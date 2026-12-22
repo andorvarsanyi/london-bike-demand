@@ -1,0 +1,21 @@
+hire_date,weekday,day_type,hires,expected_hires,pct_vs_expected,max_temp_c,wet_daytime_hours,explanation,direction
+2016-12-25,Sunday,weekend,36653.0,15119.0,142.4,14.0,0,"Christmas Day: no Tube, buses or trains; Christmas-New Year week; dry, while the same weekday around it averaged 2.5 hours of rain; 5 °C warmer than usual",above
+2015-07-09,Thursday,workday,72504.0,38680.0,87.4,23.0,0,Tube strike: no Underground service,above
+2015-08-06,Thursday,workday,63468.0,34350.0,84.8,23.0,2,Tube strike: no Underground service,above
+2015-10-31,Saturday,weekend,27464.0,15879.0,73.0,15.0,0,"dry, while the same weekday around it averaged 4.5 hours of rain",above
+2016-05-07,Saturday,weekend,43819.0,25536.0,71.6,23.5,0,"dry, while the same weekday around it averaged 1.8 hours of rain; 10 °C warmer than usual",above
+2015-03-07,Saturday,weekend,27365.0,16157.0,69.4,16.0,0,6 °C warmer than usual,above
+2015-12-19,Saturday,weekend,18754.0,11583.0,61.9,16.5,0,"dry, while the same weekday around it averaged 3.8 hours of rain; 4 °C warmer than usual",above
+2015-05-10,Sunday,weekend,32226.0,20451.0,57.6,18.5,0,"dry, while the same weekday around it averaged 2.0 hours of rain",above
+2016-08-14,Sunday,weekend,43848.0,28219.0,55.4,22.5,0,,above
+2016-09-24,Saturday,weekend,35786.0,23488.0,52.4,23.0,0,"dry, while the same weekday around it averaged 4.4 hours of rain; 6 °C warmer than usual",above
+2015-08-31,Monday,holiday,9639.0,28752.0,-66.5,16.5,9,bank holiday; 9 daytime hours of rain,below
+2017-01-01,Sunday,weekend,6421.0,17450.0,-63.2,10.0,10,Christmas-New Year week; 10 daytime hours of rain,below
+2015-07-26,Sunday,weekend,12398.0,33655.0,-63.2,18.0,7,7 daytime hours of rain,below
+2016-01-03,Sunday,weekend,4869.0,12676.0,-61.6,10.5,8,8 daytime hours of rain,below
+2015-12-24,Thursday,workday,8908.0,22651.0,-60.7,14.0,3,Christmas-New Year week,below
+2015-04-03,Friday,holiday,11298.0,28072.0,-59.8,12.0,5,bank holiday; 5 daytime hours of rain,below
+2016-03-28,Monday,holiday,10216.0,25279.0,-59.6,12.0,3,bank holiday,below
+2015-07-24,Friday,workday,16034.0,38996.0,-58.9,18.5,11,11 daytime hours of rain,below
+2016-12-30,Friday,workday,11566.0,27621.0,-58.1,5.0,0,Christmas-New Year week,below
+2016-12-27,Tuesday,holiday,10842.0,25692.0,-57.8,7.0,0,bank holiday; Christmas-New Year week,below

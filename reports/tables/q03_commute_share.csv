@@ -1,0 +1,7 @@
+weekday,n_days,pct_in_commute_peaks,avg_hires_8am,avg_hires_5pm,avg_hires_midday,peak_to_midday_ratio
+Monday,94,63.9,3876.0,3316.0,1051.0,3.69
+Tuesday,104,63.2,4136.0,3392.0,1118.0,3.7
+Wednesday,104,62.3,4045.0,3364.0,1140.0,3.55
+Thursday,104,61.0,4094.0,3266.0,1210.0,3.38
+Friday,99,58.5,3709.0,3106.0,1269.0,2.92
+All workdays,505,61.8,3977.0,3290.0,1159.0,3.43

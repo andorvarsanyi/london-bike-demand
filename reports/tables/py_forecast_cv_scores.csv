@@ -1,0 +1,6 @@
+model,Mar 2016,Apr 2016,May 2016,Jun 2016,Jul 2016,Aug 2016,mean
+LightGBM: calendar + lags (no weather),17.78,17.57,20.32,20.07,14.73,15.01,17.58
+LightGBM: calendar + weather,12.07,10.91,12.88,12.83,10.04,9.41,11.36
+LightGBM: calendar + weather + lags,12.34,11.73,12.18,15.47,10.3,10.19,12.04
+Profile (training mean by day type and hour),25.53,17.77,27.93,24.87,32.24,29.21,26.26
+Seasonal naive (same hour last week),24.9,26.1,28.08,29.58,17.52,18.76,24.16

@@ -1,0 +1,7 @@
+weather,n_hours_total,n_hours_matched,naive_change_pct,matched_change_pct
+Scattered clouds,3960,2507.0,27.7,-4.6
+Broken clouds,3480,2216.0,2.2,-6.6
+Cloudy,1440,1056.0,-45.5,1.8
+Rain / light rain,2070,1423.0,-38.6,-29.8
+Rain with thunderstorm,14,7.0,-50.3,-50.4
+Snowfall,59,39.0,-78.4,-32.4

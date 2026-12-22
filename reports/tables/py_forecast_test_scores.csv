@@ -1,0 +1,6 @@
+model,WAPE %,MAE,RMSE,peak-hour WAPE %,error vs naive
+Seasonal naive (same hour last week),21.865,245.731,479.064,14.646,0.0
+Profile (training mean by day type and hour),25.554,287.19,470.542,21.443,0.169
+LightGBM: calendar + lags (no weather),17.024,191.33,357.59,12.339,-0.221
+LightGBM: calendar + weather,15.173,170.524,301.64,14.845,-0.306
+LightGBM: calendar + weather + lags,13.985,157.172,288.933,11.274,-0.36
